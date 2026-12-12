@@ -357,7 +357,7 @@
                                   <tr>
                                     <td width="15%">2:35pm - 3:15pm</td>
                                     <td width="25%">Invited Talk 1 - Nitin Sharma</td>
-                                    <td width="60%"> TBD
+                                    <td width="60%"> Product Search for AI Shoppers: Ranking, Trust, and Evaluation in Agentic Commerce
                                     </td>
                                   </tr>
                                   <tr>
@@ -421,7 +421,7 @@
     </section>
 
     
-<!--     <section id="speakers">
+    <section id="speakers">
         <h2 class="section-heading">Invited Speakers</h2>
         <div class="container">
             <div class="row">
@@ -431,23 +431,59 @@
 
                  <div class="col-sm-3">
                     <div class="team-member">
-                        <img src="images/chuxu_zhang.jpg" class="img-responsive img-circle" alt="">
-                        <h4>Chuxu Zhang</h4>
-                        <p class="text-muted">Associate Professor & Director, MINDS Labs<br>University of Connecticut, CT<br>&nbsp;</p>
+                        <img src="images/Nitin_sharma.jpg" class="img-responsive img-circle" alt="">
+                        <h4>Nitin Sharma</h4>
+                        <p class="text-muted">Distinguished Engineer & Architect, AIML & Agentic AI <br>Paypal, CA<br>&nbsp;</p>
                         <ul class="list-inline social-buttons-team">
-                          <li><a href="https://chuxuzhang.github.io/" target="_blank"><i class="fa fa-home"></i></a>
-                          </li> 
-                          <li><a href="https://www.linkedin.com/in/chuxu-zhang-22504878/" target="_blank"><i class="fa fa-linkedin"></i></a>
+                          <!-- <li><a href="https://scholar.google.com/citations?user=BFpx6XgAAAAJ&hl=en" target="_blank"><i class="fa fa-home"></i></a>
+                          </li>  -->
+                          <li><a href="https://www.linkedin.com/in/neuralnit/" target="_blank"><i class="fa fa-linkedin"></i></a>
                           </li>
-                          <li><a target="_blank" href="https://scholar.google.com/citations?user=ZbZ0l0oAAAAJ&hl=en"><i class="fa fa-graduation-cap"></i></a>
+                          <li><a target="_blank" href="https://scholar.google.com/citations?user=BFpx6XgAAAAJ&hl=en"><i class="fa fa-graduation-cap"></i></a>
                           </li>
                         </ul>
                     </div>
                 </div>
 
+        <script>
+              function myFunction(id) {
+                var x = document.getElementById(id);
+                if (x.style.display === "none") {
+                  x.style.display = "block";
+                } else {
+                  x.style.display = "none";
+                }
+              }
+            </script>
+
+          <table width="75%" class="tg"><tbody>
+            <tr>
+                
+                <th class="tg-odj0" width="12%">Speaker</th>
+                <th class="tg-odj0" width="60%">Title</th>
+                </font>
+            </tr>
+
+            <tr>
+                <td width="12%">Nitin Sharma</td>
+                <td width="60%">Product Search for AI Shoppers: Ranking, Trust, and Evaluation in Agentic Commerce [<a href="" style="color:#00008b;" target="_blank">presentation</a>] [<a style="color:#00008b;" href="#!" style="color:#F1C40F;" onclick='myFunction("talk_1")'><b>Abstract</a>]
+                    <p class="large text-muted">
+                    <font size="2px">
+                     <a id="talk_1" style="display:none;white-space:pre-wrap;text-decoration:none">
+<b>Abstract:</b> <br> 
+ Shopping agents are increasingly used to search product catalogs, compare options, and complete purchases on behalf of users. Most product search systems, however, were designed around human behavior, including position bias in result lists and click feedback for training and evaluation. Recent audits of LLM-based shopping agents report position biases that vary across models and model versions, sensitivity of product selection to rewritten product descriptions, and susceptibility to instructions embedded in catalog content. Evaluation practices that rely on simulated users or LLM judges have also been found to be unreliable proxies for human judgment.
+
+This talk reviews the published evidence on these problems and discusses how ranking and evaluation assumptions developed for human users apply to agent consumers. It also proposes a controlled measurement of requirement loss in multi-stage agent pipelines on a public shopping-agent benchmark with annotated requirements. A planner model rewrites each shopper query across one or more hops, with and without an instruction to preserve stated requirements. An LLM judge, validated against human labels, scores retention of the requirements stated in the query, and downstream effects are measured as task accuracy and rubric satisfaction under paired comparisons with bootstrap confidence intervals. The talk concludes with directions for future work, including randomized audits of agent choices, provenance information for catalog fields, and evaluation that combines a small number of human labels with LLM judgments.
+</a>
+                    </font></p>
+                </td>
+            </tr>
+          </table>
+
+
             </div>
         </div>
-    </section> -->
+    </section>
 
 
 <!--     <section id="papers" class="bg-mid-gray">
